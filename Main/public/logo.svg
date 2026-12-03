@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="Satish Oils Logo">
+  <g transform="translate(8, 8)">
+    <path d="M10 34C10 26 14 22 24 22C34 22 38 26 38 34L35 44C34.2 46.4 32 48 29.5 48H18.5C16 48 13.8 46.4 13 44L10 34Z" stroke="#231B15" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M24 22L33 6" stroke="#231B15" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M24 3C24 3 18.5 10.5 18.5 14.5C18.5 17.5 21 20 24 20C27 20 29.5 17.5 29.5 14.5C29.5 10.5 24 3 24 3Z" fill="#B4690E"/>
+    <circle cx="22.5" cy="14.5" r="1.4" fill="#FAF7F2"/>
+  </g>
+  <text x="64" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#231B15" letter-spacing="-0.4">Satish Oils</text>
+  <text x="65" y="50" font-family="system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#B4690E" letter-spacing="2.2">COLD-PRESSED · గానుగ నూనె</text>
+</svg>
